@@ -1,6 +1,6 @@
 # GGBase Unity Plugin Integration
 
-Version:2.5.5
+Version:2.6.0
 
 ```js
 当前聚合版本
