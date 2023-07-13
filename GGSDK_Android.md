@@ -209,7 +209,7 @@ implementation 'com.applovin.mediation:google-ad-manager-adapter:21.2.0.0'
 #### Bigo [new]
 
 ```
-implementation 'com.bigossp:max-mediation:3.0.2.0'
+implementation 'com.bigossp:max-mediation:3.0.3.0'
 ```
 
 #### NetMarvel [new]
@@ -621,7 +621,7 @@ GGAnalysis.track("eventName","info_key1","info_value1","info_key2",222);
 > 升级说明：
 >
 > ```
-> implementation 'com.bigossp:max-mediation:3.0.2.0'
+> implementation 'com.bigossp:max-mediation:3.0.3.0'
 > ```
 
 ### v2.6.0
