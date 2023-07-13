@@ -1,1 +1,1 @@
-Welcome to the Publish wiki!
+Welcome to the GameGoing publish wiki!
